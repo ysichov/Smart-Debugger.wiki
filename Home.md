@@ -10,3 +10,11 @@ It will show all local and global variables including deep structure and ABAP ob
 
 ![Example 2](https://ysychov.files.wordpress.com/2020/07/iter.jpg)
 
+Button "Initials" change empty variable visibility mode.
+
+In left corner there are 4 buttons to send standard debug code (F5, F6, F7, F8 ).
+
+Double click on table opens a new tab with the table contents. You can open as many tables as you need or allows your monitor resolution.
+
+It is only alpha version of first step to full Time travel Debugging like in PyTrace
+
