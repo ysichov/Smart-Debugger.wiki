@@ -18,3 +18,7 @@ Double click on table opens a new tab with the table contents. You can open as m
 
 It is only alpha version of first step to full Time travel Debugging like in PyTrace
 
+Alpha 0.2 code viewer added
+
+![code viewer](https://ysychov.files.wordpress.com/2020/09/new-debugger.jpg)
+
